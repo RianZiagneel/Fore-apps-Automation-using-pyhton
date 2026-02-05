@@ -8,3 +8,6 @@ class BasePage:
 
     def type(self, locator, text):
         self.driver.find_element(*locator).send_keys(text)
+
+    def get_text(self, locator):
+        return self.driver.find_element(*locator).text

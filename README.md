@@ -1,7 +1,6 @@
 Automation Scope:
 - Login
 - Delivery order creation
-- Order cancellation
 
 Assumptions:
 - Test account already exists

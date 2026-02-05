@@ -1,13 +1,11 @@
 from appium.webdriver.common.appiumby import AppiumBy
-from core.base_page import BasePage
+from pages.base_page import BasePage
 
 
 class HomePage(BasePage):
 
     DELIVERY_BUTTON = (AppiumBy.ID, "coffee.fore2.fore:id/deliveryTitleCard")
     PICKUP_BUTTON = (AppiumBy.ID, "coffee.fore2.fore:id/pickupTitleCard")
-
-
 
     def choose_delivery(self):
         self.tap(self.DELIVERY_BUTTON)
